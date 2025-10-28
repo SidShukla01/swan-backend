@@ -1,0 +1,27 @@
+[
+  {
+    "username": "Siddharth",
+    "password": "sid@2005",
+    "role": "super-admin"
+  },
+  {
+    "username": "Swastik",
+    "password": "1234",
+    "role": "admin"
+  },
+  {
+    "username": "Vaibhav",
+    "password": "1234",
+    "role": "admin"
+  },
+  {
+    "username": "Tanu",
+    "password": "1234",
+    "role": "user"
+  },
+  {
+    "username": "Harsh",
+    "password": "1234",
+    "role": "user"
+  }
+]
